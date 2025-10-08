@@ -1,1 +1,2 @@
 # test
+# icepanel-mcp-server
